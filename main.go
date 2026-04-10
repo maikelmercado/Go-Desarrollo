@@ -5,6 +5,8 @@ import (
 	"math"
 	"strconv"
 	"rsc.io/quote"
+	"time"
+	
 ) //importar un paquete biblioteca de go fmt entradas y salidas de datos
 
 func main() { //Funcion main
@@ -85,10 +87,10 @@ func main() { //Funcion main
 
 //Paquete Fmt
 
-name := "Maik"
-agei := 28
+	name := "Maik"
+	agei := 28
 
-fmt.Printf("mi nombre es %s y tengo %d años.\n", name, agei) //caracteres %s sting %d Entero %v cuando no se sabe que tipo de dato es 
+	fmt.Printf("mi nombre es %s y tengo %d años.\n", name, agei) //caracteres %s sting %d Entero %v cuando no se sabe que tipo de dato es 
 
 
 // ingresando datos 
@@ -102,15 +104,17 @@ fmt.Printf("mi nombre es %s y tengo %d años.\n", name, agei) //caracteres %s st
 
 // OPERACIONES ARITMETICAS
 
-a := 10
-b := 20
-b++
+	a := 10
+	b := 20
+	b++
 
-fmt.Println(a + b)
+	fmt.Println(a + b)
+
+// PAQUETE MATH FUNCIONES NUMERICOS OPERACIONES MATEMATICAS
+	fmt.Println(math.Sqrt(64)) //saca la raiz cuadrada de 64
+	fmt.Println(math.Cbrt(27)) //saca el cuvico
 
 
-
-}
 
 
 
